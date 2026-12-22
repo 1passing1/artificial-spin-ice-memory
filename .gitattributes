@@ -1,0 +1,7 @@
+# Keep simulation outputs and SHA-256 checks byte-identical across platforms.
+* -text
+*.docx binary
+*.pdf binary
+*.npz binary
+*.zip binary
+*.png binary
